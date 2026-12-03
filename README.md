@@ -22,6 +22,7 @@ Object-oriented 2D tap-to-destroy game built in Processing (Java), featuring ene
 
 ## Project Structure
 
+```text
 Alien_Defense/
 ├── data/
 ├── Alien_Defense.pde
