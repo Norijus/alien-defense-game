@@ -6,7 +6,7 @@ abstract class Enemy //Abstract class Enemy this class is like a blueprint to ot
   private PVector ePosition = new PVector();
   private PVector vel = new PVector();
   private PImage enemyShip;
-  private int damage = 5;
+  private int damage = 50;
   
   
   Enemy(float eSpeed, String enemyImg) //Class constructor which takes the speed for the enemy. This speed increase by ever 5 rounds.

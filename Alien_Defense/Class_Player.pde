@@ -3,9 +3,8 @@ class Player{ //Class Player which will be the user.
 private float positionPlayerX = 500; 
 private float positionPlayerY = 400;
 float playerWidth = 100, playerHeight = 100;
-private int playerHealth = 5000;
+private int playerHealth = 450;
 private Animation playerAni;
-
 
  Player() 
  {
